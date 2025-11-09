@@ -1,0 +1,70 @@
+.filter-panel {
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  width: 280px;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.filter-panel h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-section label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #222;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-buttons button {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-buttons button.active {
+  background: #0073e6;
+  color: #fff;
+  border-color: #0073e6;
+}
+
+.filter-buttons button:hover {
+  background: #e8e8e8;
+}
+
+.filter-section input,
+.filter-section select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  outline: none;
+  width: 100%;
+}
+
+.filter-section input:focus,
+.filter-section select:focus {
+  border-color: #0073e6;
+}
